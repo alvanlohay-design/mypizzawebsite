@@ -1,0 +1,227 @@
+body{
+    background-color: papayawhip;
+    line-height: 1.6;
+    margin: 0 auto;
+    padding: 0 1rem;
+    align-items: center;
+    justify-content: center;
+    display: g;
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    border-radius: 20px;
+    text-align: center;
+}
+header h1{
+    color: blue;
+    font-size: 3rem;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+header nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+.container{
+    background-color: skyblue;
+    border-radius: 10px;
+    margin-bottom: 0px;
+}
+.container h2,p{
+    font-size: 25px;
+    color: brown;
+    margin-left: 5%;
+}
+main{
+
+    margin: 2rem 0;
+}
+.menu{
+    background-color:mistyrose ;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.menu h2{
+    text-align: center;
+    color: red;
+    font-size: 40px;
+    width: 100%;
+    margin-bottom: 0;
+}
+.menu p{
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 0%;
+    width: 100%;
+    color: black;
+    font-size: 30px;
+}
+.menu article{
+    background-color: white;
+    display: flex;
+    border-width: 2px;
+    border-style: solid;
+    border-color: lightgrey;
+    border-radius: 20px;
+    align-items: center;
+    padding: 1rem;
+}
+.menu img{
+     border-radius: 10px;
+     object-fit: cover;
+}
+.menu h3{
+    text-align: center;
+    color: red;
+     font-size:25px;
+    font-weight:bold;
+    width: 100%;
+}
+.menu #price{
+    text-align: center;
+    color:darkgreen;
+    font-size:25px;
+    font-weight:bold;
+    width: 100%;
+}
+#customer_order{
+    margin: 0 auto;
+    padding: 0.5rem;
+    width: 70%;
+    border-radius: 20px;
+    background-color: aquamarine;
+    border-width: 2px;
+    border-style: solid;
+    border-color: lightgrey;
+}
+#customer_order label{
+     font-weight: bold;
+     color: black;
+     font-size: 20px;
+     
+}
+#customer_order input,
+#customer_order select,
+#customer_order textarea{
+    border-radius: 5px;
+    border-width: 1px;
+    width: fit-content;
+    padding: 0.7rem;
+    font-size: 20px;
+}
+#customer_order button{
+    background-color: green;
+    color: black;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#customer_order button:hover{
+    background-color: orangered;
+
+}
+#conform{
+    width: 500px;
+    border-radius: 20px;
+     margin: 0 auto;
+    padding: 0.5rem;
+    background-color: lightpink;
+    border-width: 2px;
+    border-style: solid;
+    border-color: lightgrey;
+}
+#conform input,
+#conform textarea{
+    border-radius: 5px;
+    border-width: 1px;
+    width: fit-content;
+    padding: 0.7rem;
+    font-size: 20px;
+}
+#conform label{
+     font-weight: bold;
+     color: black;
+     font-size: 20px;
+}
+#conform button{
+    background-color: yellow;
+    color: black;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#conform button:hover{
+    color: blue;
+    background-color: beige;
+}
+#about{
+    background-color: lightgrey;
+    padding: 0.8rem;
+    margin: 0 50px;
+    border-radius: 20px;
+}
+#about p,h2{
+    color: black;
+    font-size: 20px;
+}
+#team{
+    padding: 2rem 1rem;
+    background-color: orange;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.2rem; 
+}
+#team img{
+    border-color: blue;
+    border-radius: 125px;
+    border-width: 10px;
+}
+#team h3{
+    color: darkgreen;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.hours{
+    margin: 10px auto;
+    padding: 20px;
+    background-color: skyblue;
+    box-shadow: 0 2px 6px;
+}
+table,tr,th,td{
+    border: 1px solid red;
+    border-collapse: collapse;
+    padding: 0.5rem;
+}
+
+.qlinks nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.qlinks nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
